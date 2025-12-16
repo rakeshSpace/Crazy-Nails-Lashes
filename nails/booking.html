@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | Crazy Nails & Lashes</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>Crazy Nails & Lashes</h1>
+                        <p>Beauty & Nail Salon</p>
+                    </div>
+                </a>
+
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="about.html">Why Choose Us</a></li>
+                    <li><a href="booking.html" class="active btn-book">Book Now</a></li>
+                    <li class="cart-icon">
+                        <a href="#" id="cart-toggle">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Book Your Appointment</h1>
+            <p>Schedule your beauty treatment with our easy online booking system</p>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking-section">
+        <div class="container">
+            <div class="booking-container">
+                <div class="booking-info">
+                    <h2>Appointment Information</h2>
+                    <p class="info-text">Fill out the form to book your appointment. We'll confirm your booking via
+                        phone or email within 24 hours.</p>
+
+                    <div class="info-box">
+                        <h3><i class="fas fa-clock"></i> Working Hours</h3>
+                        <ul>
+                            <li><strong>Monday - Saturday:</strong> 9:00 AM - 8:00 PM</li>
+                            <li><strong>Sunday:</strong> 10:00 AM - 6:00 PM</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-box">
+                        <h3><i class="fas fa-phone-alt"></i> Contact Information</h3>
+                        <ul>
+                            <li><strong>Phone:</strong> 8264304266 / 8264304206</li>
+                            <li><strong>Email:</strong> bookings@crazynailsandlashes.com</li>
+                            <li><strong>Address:</strong> Beauty Parlour Street, City Center</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-box">
+                        <h3><i class="fas fa-info-circle"></i> Important Notes</h3>
+                        <ul>
+                            <li>Please arrive 5-10 minutes before your appointment</li>
+                            <li>Cancellations require 24 hours notice</li>
+                            <li>Late arrivals may result in shortened service time</li>
+                            <li>Consultation is included with all first-time services</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="booking-form-container">
+                    <div class="booking-form-header">
+                        <h2>Book Your Service</h2>
+                        <p>Fill out the form below to schedule your appointment</p>
+                    </div>
+
+                    <form id="bookingForm" class="booking-form">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" class="form-control" required
+                                placeholder="Enter your full name">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" class="form-control" required
+                                    placeholder="Enter your phone number">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" class="form-control" required
+                                    placeholder="Enter your email address">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Select Service *</label>
+                            <select id="service" class="form-control" required>
+                                <option value="">Choose a service</option>
+                                <optgroup label="Nail Services">
+                                    <option value="Acrylic Extension">Acrylic Extension (₹1000)</option>
+                                    <option value="Gel Extension">Gel Extension (₹1200)</option>
+                                    <option value="Full Tip Extension">Full Tip Extension (₹1000)</option>
+                                    <option value="Gel Polish">Gel Polish (₹800)</option>
+                                    <option value="French Nails">French Nails (₹1400)</option>
+                                </optgroup>
+                                <optgroup label="Eyelash Services">
+                                    <option value="Classic Eyelash Extension">Classic Extension (₹2500)</option>
+                                    <option value="Volume Eyelash Extension">Volume Extension (₹4500)</option>
+                                    <option value="Mega Volume Eyelash Extension">Mega Volume Extension (₹5500)</option>
+                                    <option value="Eyelash Refill">Eyelash Refill (₹1500)</option>
+                                </optgroup>
+                                <optgroup label="Facials & Skin">
+                                    <option value="Fruit Facial">Fruit Facial (₹2000)</option>
+                                    <option value="Hydra Facial">Hydra Facial (₹5000)</option>
+                                    <option value="Vitamin-C Facial">Vitamin-C Facial (₹3700)</option>
+                                </optgroup>
+                                <optgroup label="Other Services">
+                                    <option value="Full Face Waxing">Full Face Waxing (₹500)</option>
+                                    <option value="Full Body Waxing">Full Body Waxing (₹4800)</option>
+                                    <option value="Premium Manicure">Premium Manicure (₹1400)</option>
+                                    <option value="Platinum Pedicure">Platinum Pedicure (₹2000)</option>
+                                </optgroup>
+                            </select>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Preferred Date *</label>
+                                <input type="date" id="date" class="form-control" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="time">Preferred Time *</label>
+                                <input type="time" id="time" class="form-control" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Additional Notes (Optional)</label>
+                            <textarea id="message" rows="4" class="form-control"
+                                placeholder="Any special requests, allergies, or additional information"></textarea>
+                        </div>
+
+                        <div class="form-submit">
+                            <button type="submit" class="btn btn-submit">Book Appointment Now</button>
+                            <p class="form-note">By booking, you agree to our <a href="#">terms and conditions</a></p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer role="contentinfo" aria-label="Footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-crown"></i>
+                        <div>
+                            <h3>Crazy Nails & Lashes</h3>
+                            <p>Beauty & Nail Salon</p>
+                        </div>
+                    </div>
+                    <p class="footer-about">Your premier destination for premium beauty and wellness services in the
+                        heart of the city.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/crazynailsandlashes" aria-label="Facebook" target="_blank"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com/crazynailsandlashes" aria-label="Instagram" target="_blank"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://twitter.com/crazynails" aria-label="Twitter" target="_blank"><i
+                                class="fab fa-twitter"></i></a>
+                        <a href="https://pinterest.com/crazynails" aria-label="Pinterest" target="_blank"><i
+                                class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="about.html">Why Choose Us</a></li>
+                        <li><a href="booking.html">Booking</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="services.html#nails">Nail Extensions</a></li>
+                        <li><a href="services.html#lashes">Eyelash Extensions</a></li>
+                        <li><a href="services.html#facials">Facials & Skin Care</a></li>
+                        <li><a href="services.html#waxing">Waxing & Threading</a></li>
+                        <li><a href="services.html#mani-pedi">Manicure & Pedicure</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Beauty Parlour Street, City Center</li>
+                        <li><i class="fas fa-phone-alt"></i> <a href="tel:8264304266">8264304266</a> / <a
+                                href="tel:8264304206">8264304206</a></li>
+                        <li><i class="fas fa-envelope"></i> <a
+                                href="mailto:info@crazynailsandlashes.com">info@crazynailsandlashes.com</a></li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 9AM-8PM, Sun: 10AM-6PM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; <span id="current-year">2023</span> Crazy Nails & Lashes. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Additional CSS for booking page
+        const style = document.createElement('style');
+        style.textContent = `
+            .booking-section {
+                padding: 80px 0;
+                background-color: var(--light);
+            }
+            
+            .booking-container {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 50px;
+                max-width: 1200px;
+                margin: 0 auto;
+            }
+            
+            .booking-info h2 {
+                font-size: 2.2rem;
+                margin-bottom: 20px;
+            }
+            
+            .info-text {
+                font-size: 1.1rem;
+                margin-bottom: 40px;
+                line-height: 1.7;
+            }
+            
+            .info-box {
+                background-color: var(--white);
+                border-radius: var(--border-radius);
+                padding: 25px;
+                margin-bottom: 25px;
+                box-shadow: var(--shadow);
+            }
+            
+            .info-box h3 {
+                font-size: 1.3rem;
+                margin-bottom: 15px;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                color: var(--primary);
+            }
+            
+            .info-box ul {
+                list-style: none;
+            }
+            
+            .info-box li {
+                margin-bottom: 10px;
+                padding-left: 5px;
+                position: relative;
+            }
+            
+            .info-box li:before {
+                content: "•";
+                color: var(--primary);
+                font-weight: bold;
+                position: absolute;
+                left: -15px;
+            }
+            
+            .booking-form-container {
+                background-color: var(--white);
+                border-radius: var(--border-radius-lg);
+                overflow: hidden;
+                box-shadow: var(--shadow-lg);
+            }
+            
+            .booking-form-header {
+                background-color: var(--primary);
+                color: var(--white);
+                padding: 30px;
+                text-align: center;
+            }
+            
+            .booking-form-header h2 {
+                font-size: 1.8rem;
+                margin-bottom: 10px;
+                color: var(--white);
+            }
+            
+            .booking-form {
+                padding: 40px;
+            }
+            
+            .form-row {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 20px;
+            }
+            
+            .form-group {
+                margin-bottom: 25px;
+            }
+            
+            .form-group label {
+                display: block;
+                margin-bottom: 10px;
+                font-weight: 500;
+                color: var(--dark);
+            }
+            
+            .form-control {
+                width: 100%;
+                padding: 15px;
+                border: 1px solid var(--light-gray);
+                border-radius: var(--border-radius);
+                font-family: 'Poppins', sans-serif;
+                font-size: 1rem;
+                transition: var(--transition);
+            }
+            
+            .form-control:focus {
+                outline: none;
+                border-color: var(--primary);
+                box-shadow: 0 0 0 3px rgba(212, 165, 116, 0.2);
+            }
+            
+            select.form-control {
+                appearance: none;
+                background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%238b7355' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+                background-repeat: no-repeat;
+                background-position: right 15px center;
+                background-size: 16px;
+                padding-right: 40px;
+            }
+            
+            .form-submit {
+                margin-top: 30px;
+            }
+            
+            .btn-submit {
+                width: 100%;
+                padding: 16px;
+                font-size: 1.1rem;
+                background-color: var(--primary);
+                border: none;
+                color: var(--white);
+                border-radius: var(--border-radius);
+                cursor: pointer;
+                transition: var(--transition);
+                font-weight: 600;
+            }
+            
+            .btn-submit:hover {
+                background-color: var(--primary-dark);
+                transform: translateY(-3px);
+                box-shadow: 0 10px 20px rgba(212, 165, 116, 0.2);
+            }
+            
+            .form-note {
+                font-size: 0.9rem;
+                color: var(--gray);
+                margin-top: 15px;
+                text-align: center;
+            }
+            
+            .form-note a {
+                color: var(--primary);
+                text-decoration: underline;
+            }
+            
+            @media (max-width: 992px) {
+                .booking-container {
+                    grid-template-columns: 1fr;
+                    gap: 40px;
+                }
+                
+                .form-row {
+                    grid-template-columns: 1fr;
+                    gap: 0;
+                }
+            }
+            
+            @media (max-width: 768px) {
+                .booking-form {
+                    padding: 30px 20px;
+                }
+                
+                .booking-form-header {
+                    padding: 25px 20px;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+
+</html>

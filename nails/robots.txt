@@ -1,0 +1,9 @@
+# robots.txt
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /includes/
+Disallow: /vendor/
+
+Sitemap: https://crazynailsandlashes.com/sitemap.xml

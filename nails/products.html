@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Products | Crazy Nails & Lashes</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>Crazy Nails & Lashes</h1>
+                        <p>Beauty & Nail Salon</p>
+                    </div>
+                </a>
+                
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="about.html">Why Choose Us</a></li>
+                    <li><a href="booking.html" class="btn-book">Book Now</a></li>
+                    <li class="cart-icon">
+                        <a href="#" id="cart-toggle">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Shopping Cart</h3>
+            <button class="cart-close" id="cart-close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be loaded here -->
+            <div class="empty-cart">
+                <i class="fas fa-shopping-cart"></i>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-amount">₹0</span>
+            </div>
+            <button class="btn checkout-btn" id="checkout-btn">Proceed to Checkout</button>
+            <button class="btn btn-outline" id="continue-shopping">Continue Shopping</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Beauty Products</h1>
+            <p>Premium beauty products for your home care routine. All products are available for purchase.</p>
+        </div>
+    </section>
+
+    <!-- Products Filter -->
+    <section class="products-filter">
+        <div class="container">
+            <div class="filter-container">
+                <div class="filter-categories">
+                    <button class="filter-btn active" data-category="all">All Products</button>
+                    <button class="filter-btn" data-category="nail-care">Nail Care</button>
+                    <button class="filter-btn" data-category="lash-care">Lash Care</button>
+                    <button class="filter-btn" data-category="skincare">Skincare</button>
+                    <button class="filter-btn" data-category="hair-removal">Hair Removal</button>
+                    <button class="filter-btn" data-category="tools">Tools & Kits</button>
+                </div>
+                <div class="filter-sort">
+                    <label for="sort-select">Sort by:</label>
+                    <select id="sort-select" class="sort-select">
+                        <option value="featured">Featured</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="newest">Newest First</option>
+                        <option value="popular">Most Popular</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-page">
+        <div class="container">
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be loaded dynamically -->
+            </div>
+            
+            <div class="products-info">
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h4>Free Shipping</h4>
+                    <p>Free delivery on orders above ₹2000</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h4>Quality Guaranteed</h4>
+                    <p>All products are premium quality</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-undo"></i>
+                    </div>
+                    <h4>Easy Returns</h4>
+                    <p>7-day return policy for unused items</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h4>Expert Support</h4>
+                    <p>Product usage guidance available</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Best Sellers</h2>
+                <p>Our most popular beauty products</p>
+            </div>
+            
+            <div class="featured-grid" id="featured-products">
+                <!-- Featured products will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Inquiry -->
+    <section class="product-inquiry">
+        <div class="container">
+            <div class="inquiry-content">
+                <h2>Need Help Choosing Products?</h2>
+                <p>Our beauty experts can help you select the right products for your needs. Contact us for personalized recommendations.</p>
+                <div class="inquiry-btns">
+                    <a href="tel:8264304266" class="btn">
+                        <i class="fas fa-phone-alt"></i> Call for Assistance
+                    </a>
+                    <a href="booking.html?service=Product Consultation" class="btn ">
+                        <i class="fas fa-calendar-alt"></i> Book Consultation
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-crown"></i>
+                        <div>
+                            <h3>Crazy Nails & Lashes</h3>
+                            <p>Beauty & Nail Salon</p>
+                        </div>
+                    </div>
+                    <p class="footer-about">Your premier destination for premium beauty and wellness services in the heart of the city.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="about.html">Why Choose Us</a></li>
+                        <li><a href="booking.html">Booking</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Product Categories</h4>
+                    <ul>
+                        <li><a href="products.html?category=nail-care">Nail Care Products</a></li>
+                        <li><a href="products.html?category=lash-care">Eyelash Products</a></li>
+                        <li><a href="products.html?category=skincare">Skincare</a></li>
+                        <li><a href="products.html?category=hair-removal">Hair Removal</a></li>
+                        <li><a href="products.html?category=tools">Tools & Kits</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Beauty Parlour Street, City Center</li>
+                        <li><i class="fas fa-phone-alt"></i> 8264304266 / 8264304206</li>
+                        <li><i class="fas fa-envelope"></i> shop@crazynailsandlashes.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 9AM-8PM, Sun: 10AM-6PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Crazy Nails & Lashes. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/products.js"></script>
+    <script>
+        // Add product-specific styles
+        const style = document.createElement('style');
+        style.textContent = `
+            /* Shopping Cart */
+            .cart-icon {
+                position: relative;
+            }
+            
+            .cart-icon a {
+                display: flex;
+                align-items: center;
+            }
+            
+            .cart-count {
+                background-color: var(--primary);
+                color: white;
+                border-radius: 50%;
+                width: 20px;
+                height: 20px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 0.8rem;
+                position: absolute;
+                top: -8px;
+                right: -8px;
+            }
+            
+            .cart-sidebar {
+                position: fixed;
+                top: 0;
+                right: -400px;
+                width: 380px;
+                height: 100vh;
+                background-color: white;
+                box-shadow: -5px 0 30px rgba(0,0,0,0.1);
+                z-index: 1100;
+                transition: var(--transition);
+                display: flex;
+                flex-direction: column;
+            }
+            
+            .cart-sidebar.active {
+                right: 0;
+            }
+            
+            .cart-header {
+                padding: 25px;
+                border-bottom: 1px solid var(--light-gray);
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+            
+            .cart-header h3 {
+                margin: 0;
+                font-size: 1.5rem;
+            }
+            
+            .cart-close {
+                background: none;
+                border: none;
+                font-size: 1.3rem;
+                cursor: pointer;
+                color: var(--gray);
+                transition: var(--transition);
+            }
+            
+            .cart-close:hover {
+                color: var(--primary);
+            }
+            
+            .cart-items {
+                flex: 1;
+                padding: 20px;
+                overflow-y: auto;
+            }
+            
+            .empty-cart {
+                text-align: center;
+                padding: 60px 20px;
+                color: var(--gray);
+            }
+            
+            .empty-cart i {
+                font-size: 3rem;
+                margin-bottom: 20px;
+                color: var(--light-gray);
+            }
+            
+            .cart-item {
+                display: flex;
+                align-items: center;
+                padding: 15px;
+                border-bottom: 1px solid var(--light-gray);
+                gap: 15px;
+            }
+            
+            .cart-item-img {
+                width: 70px;
+                height: 70px;
+                background-color: var(--accent);
+                border-radius: 8px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            
+            .cart-item-img i {
+                font-size: 1.8rem;
+                color: var(--primary);
+            }
+            
+            .cart-item-info {
+                flex: 1;
+            }
+            
+            .cart-item-name {
+                font-weight: 500;
+                margin-bottom: 5px;
+            }
+            
+            .cart-item-price {
+                color: var(--primary);
+                font-weight: 600;
+            }
+            
+            .cart-item-remove {
+                background: none;
+                border: none;
+                color: var(--gray);
+                cursor: pointer;
+                transition: var(--transition);
+            }
+            
+            .cart-item-remove:hover {
+                color: #ff4757;
+            }
+            
+            .cart-footer {
+                padding: 25px;
+                border-top: 1px solid var(--light-gray);
+            }
+            
+            .cart-total {
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 20px;
+                font-size: 1.2rem;
+                font-weight: 600;
+            }
+            
+            .checkout-btn {
+                width: 100%;
+                margin-bottom: 10px;
+            }
+            
+            .cart-overlay {
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background-color: rgba(0,0,0,0.5);
+                z-index: 1099;
+                display: none;
+            }
+            
+            .cart-overlay.active {
+                display: block;
+            }
+            
+            /* Products Filter */
+            .products-filter {
+                padding: 30px 0;
+                background-color: var(--light);
+                border-bottom: 1px solid var(--light-gray);
+            }
+            
+            .filter-container {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                flex-wrap: wrap;
+                gap: 20px;
+            }
+            
+            .filter-categories {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+            
+            .filter-btn {
+                padding: 10px 20px;
+                background-color: white;
+                border: 1px solid var(--light-gray);
+                border-radius: 50px;
+                font-weight: 500;
+                cursor: pointer;
+                transition: var(--transition);
+            }
+            
+            .filter-btn:hover,
+            .filter-btn.active {
+                background-color: var(--primary);
+                color: white;
+                border-color: var(--primary);
+            }
+            
+            .filter-sort {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+            
+            .sort-select {
+                padding: 10px 15px;
+                border: 1px solid var(--light-gray);
+                border-radius: var(--border-radius);
+                background-color: white;
+                font-family: 'Poppins', sans-serif;
+            }
+            
+            /* Products Page */
+            .products-page {
+                padding: 80px 0;
+            }
+            
+            .products-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+                gap: 30px;
+                margin-bottom: 60px;
+            }
+            
+            .product-card {
+                background-color: white;
+                border-radius: var(--border-radius-lg);
+                overflow: hidden;
+                box-shadow: var(--shadow);
+                transition: var(--transition);
+                border: 1px solid var(--light-gray);
+            }
+            
+            .product-card:hover {
+                transform: translateY(-10px);
+                box-shadow: var(--shadow-lg);
+            }
+            
+            .product-img {
+                height: 220px;
+                background-color: var(--accent);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                position: relative;
+            }
+            
+            .product-img i {
+                font-size: 4rem;
+                color: var(--primary);
+            }
+            
+            .product-badge {
+                position: absolute;
+                top: 15px;
+                right: 15px;
+                background-color: var(--primary);
+                color: white;
+                padding: 5px 12px;
+                border-radius: 20px;
+                font-size: 0.8rem;
+                font-weight: 500;
+            }
+            
+            .product-info {
+                padding: 25px;
+            }
+            
+            .product-info h4 {
+                font-size: 1.3rem;
+                margin-bottom: 10px;
+                min-height: 60px;
+            }
+            
+            .product-info p {
+                color: var(--gray);
+                margin-bottom: 15px;
+                font-size: 0.95rem;
+                line-height: 1.6;
+            }
+            
+            .product-price {
+                color: var(--primary);
+                font-weight: 600;
+                font-size: 1.5rem;
+                margin-bottom: 15px;
+            }
+            
+            .product-actions {
+                display: flex;
+                gap: 10px;
+            }
+            
+            .product-actions .btn {
+                flex: 1;
+                padding: 10px;
+                font-size: 0.9rem;
+            }
+            
+            .products-info {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+                gap: 30px;
+                margin-top: 60px;
+                padding-top: 60px;
+                border-top: 1px solid var(--light-gray);
+            }
+            
+            .info-card {
+                text-align: center;
+                padding: 30px 20px;
+                background-color: var(--light);
+                border-radius: var(--border-radius);
+                transition: var(--transition);
+            }
+            
+            .info-card:hover {
+                transform: translateY(-5px);
+                box-shadow: var(--shadow);
+            }
+            
+            .info-icon {
+                width: 60px;
+                height: 60px;
+                background-color: var(--accent);
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin: 0 auto 20px;
+                color: var(--primary);
+                font-size: 1.5rem;
+            }
+            
+            .info-card h4 {
+                font-size: 1.2rem;
+                margin-bottom: 10px;
+            }
+            
+            /* Featured Products */
+            .featured-products {
+                padding: 80px 0;
+            }
+            
+            .featured-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 30px;
+                margin-top: 3rem;
+            }
+            
+            /* Product Inquiry */
+            .product-inquiry {
+                padding: 80px 0;
+                background-color: var(--primary);
+                color: white;
+                text-align: center;
+            }
+            
+            .inquiry-content h2 {
+                font-size: 2.5rem;
+                margin-bottom: 20px;
+                color: white;
+            }
+            
+            .inquiry-content p {
+                font-size: 1.1rem;
+                max-width: 700px;
+                margin: 0 auto 30px;
+                color: rgba(255,255,255,0.9);
+            }
+            
+            .inquiry-btns {
+                display: flex;
+                justify-content: center;
+                gap: 20px;
+                flex-wrap: wrap;
+            }
+            
+            .product-inquiry .btn {
+                background-color: white;
+                color: var(--primary);
+            }
+            
+            .product-inquiry .btn:hover {
+                background-color: var(--accent);
+                color: var(--dark);
+            }
+            
+            .product-inquiry .btn-outline {
+                border-color: white;
+                color: white;
+            }
+            
+            .product-inquiry .btn-outline:hover {
+                background-color: white;
+                color: var(--primary);
+            }
+            
+            /* Responsive */
+            @media (max-width: 768px) {
+                .cart-sidebar {
+                    width: 100%;
+                    right: -100%;
+                }
+                
+                .filter-container {
+                    flex-direction: column;
+                    align-items: flex-start;
+                }
+                
+                .inquiry-btns {
+                    flex-direction: column;
+                    align-items: center;
+                }
+                
+                .products-grid {
+                    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+                }
+            }
+            
+            @media (max-width: 576px) {
+                .products-grid {
+                    grid-template-columns: 1fr;
+                }
+                
+                .products-info {
+                    grid-template-columns: 1fr;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>

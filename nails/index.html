@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crazy Nails & Lashes | Premium Beauty Salon | Nail Art & Eyelash Extensions</title>
+    <meta name="description" content="Premier beauty salon specializing in nail extensions, eyelash treatments, facials, waxing & premium beauty services. Book your appointment today for stunning transformations.">
+    <meta name="keywords" content="nail salon, eyelash extensions, beauty salon, nail art, manicure, pedicure, facial treatments, waxing, beauty services">
+    <meta name="author" content="Crazy Nails & Lashes">
+    <link rel="canonical" href="https://crazynailsandlashes.com">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Crazy Nails & Lashes | Premium Beauty Salon">
+    <meta property="og:description" content="Experience premium beauty services with expert nail artistry and stunning eyelash extensions.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1560066984-138dadb4c035?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:url" content="https://crazynailsandlashes.com">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Crazy Nails & Lashes | Premium Beauty Salon">
+    <meta name="twitter:description" content="Premium beauty salon with expert nail and eyelash services.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1560066984-138dadb4c035?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BeautySalon",
+        "name": "Crazy Nails & Lashes",
+        "description": "Premium beauty salon specializing in nail extensions, eyelash treatments, and beauty services",
+        "url": "https://crazynailsandlashes.com",
+        "telephone": "+918264304266",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Beauty Parlour Street",
+            "addressLocality": "City Center",
+            "addressCountry": "IN"
+        },
+        "openingHours": [
+            "Mo-Sa 09:00-20:00",
+            "Su 10:00-18:00"
+        ],
+        "priceRange": "₹₹",
+        "image": "https://images.unsplash.com/photo-1560066984-138dadb4c035?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+    }
+    </script>
+    
+    <!-- Structured Data for Services -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Nail Salon",
+        "provider": {
+            "@type": "BeautySalon",
+            "name": "Crazy Nails & Lashes"
+        },
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Beauty Services",
+            "itemListElement": [
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Acrylic Nail Extensions",
+                        "description": "Professional acrylic nail extensions with custom designs"
+                    },
+                    "price": "1000",
+                    "priceCurrency": "INR"
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Eyelash Extensions",
+                        "description": "Classic, Volume, and Mega Volume eyelash extensions"
+                    },
+                    "price": "2500",
+                    "priceCurrency": "INR"
+                }
+            ]
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <nav class="navbar" role="navigation" aria-label="Main Navigation">
+                <a href="index.html" class="logo" aria-label="Crazy Nails & Lashes Home">
+                    <div class="logo-icon" aria-hidden="true">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>Crazy Nails & Lashes</h1>
+                        <p>Beauty & Nail Salon</p>
+                    </div>
+                </a>
+
+                <button class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+                <ul class="nav-links" role="menubar">
+                    <li role="none"><a href="index.html" class="active" role="menuitem" aria-current="page">Home</a></li>
+                    <li role="none"><a href="services.html" role="menuitem">Services</a></li>
+                    <li role="none"><a href="products.html" role="menuitem">Products</a></li>
+                    <li role="none"><a href="gallery.html" role="menuitem">Gallery</a></li>
+                    <li role="none"><a href="about.html" role="menuitem">Why Choose Us</a></li>
+                    <li role="none"><a href="booking.html" class="btn-book" role="menuitem">Book Now</a></li>
+                    <li class="cart-icon" role="none">
+                        <a href="#" id="cart-toggle" role="menuitem" aria-label="Shopping cart">
+                            <i class="fas fa-shopping-cart" aria-hidden="true"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Carousel Section -->
+    <section class="hero-carousel" role="banner" aria-label="Hero Carousel">
+        <div class="carousel-container">
+            <!-- Carousel Slides -->
+            <div class="carousel-slides">
+                <!-- Slide 1 -->
+                <div class="carousel-slide active" data-slide="1">
+                    <div class="slide-image" style="background-image: url('https://images.unsplash.com/photo-1560066984-138dadb4c035?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <div class="container">
+                            <h1 class="animate-slide-up">Reveal Your Beautiful Self</h1>
+                            <p class="animate-slide-up">Where artistry meets perfection. Premium nail care, stunning eyelash extensions, and rejuvenating beauty treatments tailored just for you.</p>
+                            <div class="hero-btns animate-slide-up">
+                                <a href="booking.html" class="btn btn-large" aria-label="Book an appointment">Book Appointment</a>
+                                <a href="services.html" class="btn btn-outline btn-large" aria-label="View our services">View Services</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-slide" data-slide="2">
+                    <div class="slide-image" style="background-image: url('https://images.unsplash.com/photo-1604654894610-df63bc536371?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <div class="container">
+                            <h1>Expert Nail Artistry</h1>
+                            <p>Experience the finest nail extensions, custom designs, and premium finishes that reflect your unique style.</p>
+                            <div class="hero-btns">
+                                <a href="services.html#nails" class="btn btn-large">Nail Services</a>
+                                <a href="gallery.html" class="btn btn-outline btn-large">View Gallery</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-slide" data-slide="3">
+                    <div class="slide-image" style="background-image: url('https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <div class="container">
+                            <h1>Stunning Lash Extensions</h1>
+                            <p>Enhance your natural beauty with our classic, volume, and mega volume eyelash extensions for captivating eyes.</p>
+                            <div class="hero-btns">
+                                <a href="services.html#lashes" class="btn btn-large">Lash Services</a>
+                                <a href="booking.html" class="btn btn-outline btn-large">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 4 -->
+                <div class="carousel-slide" data-slide="4">
+                    <div class="slide-image" style="background-image: url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide-content">
+                        <div class="container">
+                            <h1>Premium Beauty Products</h1>
+                            <p>Discover our exclusive range of beauty products for professional home care and maintenance.</p>
+                            <div class="hero-btns">
+                                <a href="products.html" class="btn btn-large">Shop Products</a>
+                                <a href="about.html" class="btn btn-outline btn-large">Why Choose Us</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carousel Controls -->
+            <button class="carousel-control prev" aria-label="Previous slide">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="carousel-control next" aria-label="Next slide">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+
+            <!-- Carousel Indicators -->
+            <div class="carousel-indicators">
+                <button class="carousel-indicator active" data-slide="1" aria-label="Go to slide 1"></button>
+                <button class="carousel-indicator" data-slide="2" aria-label="Go to slide 2"></button>
+                <button class="carousel-indicator" data-slide="3" aria-label="Go to slide 3"></button>
+                <button class="carousel-indicator" data-slide="4" aria-label="Go to slide 4"></button>
+            </div>
+
+            <!-- Scroll Down Indicator -->
+            <div class="scroll-down">
+                <a href="#featured-services" aria-label="Scroll down">
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hero Features (Moved outside carousel) -->
+    <div class="hero-features-section">
+        <div class="container">
+            <div class="hero-features">
+                <div class="hero-feature animate-slide-up">
+                    <i class="fas fa-award"></i>
+                    <div>
+                        <h4>Certified Professionals</h4>
+                        <p>Expert technicians with years of experience</p>
+                    </div>
+                </div>
+                <div class="hero-feature animate-slide-up">
+                    <i class="fas fa-shield-alt"></i>
+                    <div>
+                        <h4>Hygiene First</h4>
+                        <p>Stringent sanitation protocols</p>
+                    </div>
+                </div>
+                <div class="hero-feature animate-slide-up">
+                    <i class="fas fa-gem"></i>
+                    <div>
+                        <h4>Premium Products</h4>
+                        <p>High-quality, safe products</p>
+                    </div>
+                </div>
+                <div class="hero-feature animate-slide-up">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>Flexible Hours</h4>
+                        <p>Open 7 days a week</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Featured Services -->
+    <section id="featured-services" class="featured-services section-padding" role="region" aria-label="Featured Services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Premium Services</h2>
+                <p>Experience excellence with our specialized beauty treatments</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-category animate-slide-up">
+                    <div class="category-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Nail Extensions</h3>
+                    <p>Acrylic, Gel, and Full Tip extensions with premium finishes and custom designs.</p>
+                    <a href="services.html#nails" class="category-link" aria-label="View nail services">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-category animate-slide-up">
+                    <div class="category-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Eyelash Extensions</h3>
+                    <p>Classic, Volume, and Mega Volume extensions for stunning, captivating eyes.</p>
+                    <a href="services.html#lashes" class="category-link" aria-label="View eyelash services">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-category animate-slide-up">
+                    <div class="category-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Facials & Skin Care</h3>
+                    <p>Rejuvenating facials, cleanups, and advanced skin treatments for glowing skin.</p>
+                    <a href="services.html#facials" class="category-link" aria-label="View facial services">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-category animate-slide-up">
+                    <div class="category-icon">
+                        <i class="fas fa-hand-sparkles"></i>
+                    </div>
+                    <h3>Waxing & Threading</h3>
+                    <p>Full body waxing, facial threading, and professional hair removal services.</p>
+                    <a href="services.html#waxing" class="category-link" aria-label="View waxing services">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="services.html" class="btn" aria-label="View all services">View All Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose section-padding" role="region" aria-label="Why Choose Us">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Crazy Nails & Lashes</h2>
+                <p>We're committed to delivering exceptional beauty experiences</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card animate-slide-up">
+                    <div class="feature-number">01</div>
+                    <h3>Expert Professionals</h3>
+                    <p>Our certified technicians have years of experience in beauty and nail artistry.</p>
+                </div>
+
+                <div class="feature-card animate-slide-up">
+                    <div class="feature-number">02</div>
+                    <h3>Premium Products</h3>
+                    <p>We use only high-quality, safe products for all our treatments and services.</p>
+                </div>
+
+                <div class="feature-card animate-slide-up">
+                    <div class="feature-number">03</div>
+                    <h3>Hygiene First</h3>
+                    <p>Stringent sanitation protocols ensure a clean and safe environment for every client.</p>
+                </div>
+
+                <div class="feature-card animate-slide-up">
+                    <div class="feature-number">04</div>
+                    <h3>Affordable Luxury</h3>
+                    <p>Premium beauty services at competitive prices with no compromise on quality.</p>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="about.html" class="btn btn-outline" aria-label="Learn more about us">Learn More About Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products section-padding" role="region" aria-label="Featured Products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Beauty Products</h2>
+                <p>Shop premium beauty products for your home care routine</p>
+            </div>
+
+            <div class="products-grid" id="featured-products-container">
+                <!-- Products loaded via JavaScript -->
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="products.html" class="btn" aria-label="Shop all products">Shop All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section bg-light section-padding" role="region" aria-label="Customer Testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Clients Say</h2>
+                <p>Real feedback from our valued customers</p>
+            </div>
+
+            <div class="testimonials-grid" id="testimonials-container">
+                <!-- Testimonials loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding" role="region" aria-label="Contact Us">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Get in touch with us for any queries or appointments</p>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <h3><i class="fas fa-map-marker-alt"></i> Location Map</h3>
+                        <div class="map-container">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.2828214846273!2d77.2065488752201!3d28.628806075671586!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5e4f0c8f6f%3A0x8e4e8f5e5b5e5b5e!2sBeauty%20Parlour%20Street%2C%20City%20Center!5e0!3m2!1sen!2sin!4v1634567890123!5m2!1sen!2sin"
+                                width="100%" 
+                                height="300" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy"
+                                title="Salon Location Map"
+                                aria-label="Map showing salon location">
+                            </iframe>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <h3><i class="fas fa-info-circle"></i> Contact Information</h3>
+                        <ul>
+                            <li>
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <strong>Address</strong>
+                                    <p>Beauty Parlour Street, City Center</p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-phone-alt"></i>
+                                <div>
+                                    <strong>Phone</strong>
+                                    <p><a href="tel:8264304266">8264304266</a> / <a href="tel:8264304206">8264304206</a></p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <strong>Email</strong>
+                                    <p><a href="mailto:info@crazynailsandlashes.com">info@crazynailsandlashes.com</a></p>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <strong>Working Hours</strong>
+                                    <p>Mon - Sat: 9:00 AM - 8:00 PM</p>
+                                    <p>Sunday: 10:00 AM - 6:00 PM</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3>Send us a Message</h3>
+                    <form id="contactForm" action="api/contact.php" method="POST">
+                        <div class="form-group">
+                            <label for="contact-name">Full Name *</label>
+                            <input type="text" id="contact-name" name="name" class="form-control" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Email Address *</label>
+                            <input type="email" id="contact-email" name="email" class="form-control" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-phone">Phone Number</label>
+                            <input type="tel" id="contact-phone" name="phone" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-subject">Subject *</label>
+                            <input type="text" id="contact-subject" name="subject" class="form-control" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Message *</label>
+                            <textarea id="contact-message" name="message" rows="5" class="form-control" required aria-required="true"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-large">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Booking CTA -->
+    <section class="quick-booking section-padding" role="region" aria-label="Quick Booking">
+        <div class="container">
+            <div class="booking-cta">
+                <div class="cta-content">
+                    <h2>Ready for Your Beauty Transformation?</h2>
+                    <p>Book your appointment today and experience the Crazy Nails & Lashes difference</p>
+                </div>
+                <div class="cta-action">
+                    <a href="booking.html" class="btn btn-outline btn-large">Book Now</a>
+                    <a href="tel:8264304266" class="btn btn-outline btn-large">
+                        <i class="fas fa-phone-alt"></i> Call: 8264304266
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer role="contentinfo" aria-label="Footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-crown"></i>
+                        <div>
+                            <h3>Crazy Nails & Lashes</h3>
+                            <p>Beauty & Nail Salon</p>
+                        </div>
+                    </div>
+                    <p class="footer-about">Your premier destination for premium beauty and wellness services in the heart of the city.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/crazynailsandlashes" aria-label="Facebook" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com/crazynailsandlashes" aria-label="Instagram" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://twitter.com/crazynails" aria-label="Twitter" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="https://pinterest.com/crazynails" aria-label="Pinterest" target="_blank"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="about.html">Why Choose Us</a></li>
+                        <li><a href="booking.html">Booking</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="services.html#nails">Nail Extensions</a></li>
+                        <li><a href="services.html#lashes">Eyelash Extensions</a></li>
+                        <li><a href="services.html#facials">Facials & Skin Care</a></li>
+                        <li><a href="services.html#waxing">Waxing & Threading</a></li>
+                        <li><a href="services.html#mani-pedi">Manicure & Pedicure</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Beauty Parlour Street, City Center</li>
+                        <li><i class="fas fa-phone-alt"></i> <a href="tel:8264304266">8264304266</a> / <a href="tel:8264304206">8264304206</a></li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:info@crazynailsandlashes.com">info@crazynailsandlashes.com</a></li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 9AM-8PM, Sun: 10AM-6PM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; <span id="current-year">2023</span> Crazy Nails & Lashes. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/918264304266?text=Hello%20Crazy%20Nails%20%26%20Lashes!%20I%20would%20like%20to%20book%20an%20appointment" 
+       class="whatsapp-float" 
+       target="_blank"
+       aria-label="Contact us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="js/main.js" defer></script>
+    <script src="js/carousel.js" defer></script>
+    <script src="js/api.js" defer></script>
+    
+    <!-- Inline Script for Carousel -->
+    <script>
+        // Current year for copyright
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+        
+        // Initialize when DOM is loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize carousel
+            initCarousel();
+            
+            // Load featured products
+            loadFeaturedProducts();
+            
+            // Load testimonials
+            loadTestimonials();
+            
+            // Initialize animations
+            initAnimations();
+        });
+        
+        // Carousel functionality
+        function initCarousel() {
+            const carousel = document.querySelector('.hero-carousel');
+            if (!carousel) return;
+            
+            const slides = carousel.querySelectorAll('.carousel-slide');
+            const indicators = carousel.querySelectorAll('.carousel-indicator');
+            const prevBtn = carousel.querySelector('.carousel-control.prev');
+            const nextBtn = carousel.querySelector('.carousel-control.next');
+            
+            let currentSlide = 0;
+            let slideInterval;
+            
+            // Function to show a specific slide
+            function showSlide(index) {
+                // Hide all slides
+                slides.forEach(slide => slide.classList.remove('active'));
+                indicators.forEach(indicator => indicator.classList.remove('active'));
+                
+                // Show the selected slide
+                slides[index].classList.add('active');
+                indicators[index].classList.add('active');
+                
+                currentSlide = index;
+            }
+            
+            // Function to go to next slide
+            function nextSlide() {
+                let nextIndex = (currentSlide + 1) % slides.length;
+                showSlide(nextIndex);
+            }
+            
+            // Function to go to previous slide
+            function prevSlide() {
+                let prevIndex = (currentSlide - 1 + slides.length) % slides.length;
+                showSlide(prevIndex);
+            }
+            
+            // Start automatic slideshow
+            function startSlideshow() {
+                slideInterval = setInterval(nextSlide, 5000); // Change slide every 5 seconds
+            }
+            
+            // Stop automatic slideshow
+            function stopSlideshow() {
+                clearInterval(slideInterval);
+            }
+            
+            // Event listeners for navigation buttons
+            if (prevBtn) {
+                prevBtn.addEventListener('click', () => {
+                    prevSlide();
+                    stopSlideshow();
+                    startSlideshow();
+                });
+            }
+            
+            if (nextBtn) {
+                nextBtn.addEventListener('click', () => {
+                    nextSlide();
+                    stopSlideshow();
+                    startSlideshow();
+                });
+            }
+            
+            // Event listeners for indicators
+            indicators.forEach((indicator, index) => {
+                indicator.addEventListener('click', () => {
+                    showSlide(index);
+                    stopSlideshow();
+                    startSlideshow();
+                });
+            });
+            
+            // Pause slideshow on hover
+            carousel.addEventListener('mouseenter', stopSlideshow);
+            carousel.addEventListener('mouseleave', startSlideshow);
+            
+            // Keyboard navigation
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowLeft') {
+                    prevSlide();
+                    stopSlideshow();
+                    startSlideshow();
+                } else if (e.key === 'ArrowRight') {
+                    nextSlide();
+                    stopSlideshow();
+                    startSlideshow();
+                }
+            });
+            
+            // Start the slideshow
+            startSlideshow();
+        }
+        
+        async function loadFeaturedProducts() {
+            try {
+                const response = await fetch('api/products.php?featured=true&limit=4');
+                const products = await response.json();
+                
+                const container = document.getElementById('featured-products-container');
+                if (container && products.length > 0) {
+                    container.innerHTML = products.map(product => `
+                        <div class="product-card animate-slide-up">
+                            <div class="product-img">
+                                ${product.badge ? `<span class="product-badge">${product.badge}</span>` : ''}
+                                <i class="fas fa-spa"></i>
+                            </div>
+                            <div class="product-info">
+                                <h4>${product.name}</h4>
+                                <p>${product.description.substring(0, 80)}...</p>
+                                <div class="product-price">₹${product.price}</div>
+                                <div class="product-actions">
+                                    <button class="btn add-to-cart" data-id="${product.id}">
+                                        <i class="fas fa-cart-plus"></i> Add to Cart
+                                    </button>
+                                    <a href="products.html?id=${product.id}" class="btn btn-outline">
+                                        <i class="fas fa-eye"></i> View
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    `).join('');
+                    
+                    // Add event listeners to add to cart buttons
+                    container.querySelectorAll('.add-to-cart').forEach(button => {
+                        button.addEventListener('click', function() {
+                            const productId = this.getAttribute('data-id');
+                            addToCart(productId);
+                        });
+                    });
+                }
+            } catch (error) {
+                console.error('Error loading featured products:', error);
+            }
+        }
+        
+        async function loadTestimonials() {
+            try {
+                const response = await fetch('api/testimonials.php?approved=true&limit=3');
+                const testimonials = await response.json();
+                
+                const container = document.getElementById('testimonials-container');
+                if (container && testimonials.length > 0) {
+                    container.innerHTML = testimonials.map(testimonial => `
+                        <div class="testimonial-card animate-slide-up">
+                            <div class="testimonial-rating">
+                                ${'★'.repeat(testimonial.rating)}${'☆'.repeat(5 - testimonial.rating)}
+                            </div>
+                            <p>"${testimonial.comment}"</p>
+                            <div class="testimonial-author">
+                                <strong>${testimonial.name}</strong>
+                                <span>${testimonial.role}</span>
+                            </div>
+                        </div>
+                    `).join('');
+                }
+            } catch (error) {
+                console.error('Error loading testimonials:', error);
+            }
+        }
+        
+        function initAnimations() {
+            // Intersection Observer for scroll animations
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-fade-in');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            });
+            
+            // Observe all elements with animation classes
+            document.querySelectorAll('.animate-slide-up, .animate-slide-left, .animate-slide-right').forEach(el => {
+                observer.observe(el);
+            });
+        }
+    </script>
+</body>
+</html>
